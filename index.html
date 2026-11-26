@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>finaggle</title>
+    <meta name="description" content="Manipulate objects with telekinetic power. Pick up a glass, pour it, break it and wind time back — with your hands, through your webcam." />
+    <!--
+      This page exists because LinkedIn's crawler cannot reach a workers.dev address, where finaggle itself
+      lives: Post Inspector answers "Unable to connect to server" although the site serves 200 to that same
+      crawler's user-agent from anywhere else. So the card is made from here, which it can reach, and the
+      button takes a person on to the real thing. The picture has to be here too, for the same reason.
+    -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cluckwork.github.io/finaggle-web/" />
+    <meta property="og:title" content="finaggle — hand-tracked objects in the browser" />
+    <meta property="og:description" content="Pick up a glass, pour it, break it and wind time back — with your hands, through your webcam. No controller, nothing installed, and the video never leaves your computer." />
+    <meta property="og:image" content="https://cluckwork.github.io/finaggle-web/preview.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="A glass tipped over a wooden table, pouring water into a spreading puddle." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <style>
+      :root { --ink: #1c1814; --dim: #54493f; --faint: #85796c; --line: #1c181433; --paper: #fbf9f3; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0; background: var(--paper); color: var(--ink);
+        font: 17px/1.6 ui-sans-serif, -apple-system, "Segoe UI", system-ui, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      main { max-width: 860px; margin: 0 auto; padding: 72px 24px 96px; }
+      h1 { font: 600 clamp(44px, 9vw, 76px)/1 "Iowan Old Style", Georgia, serif; letter-spacing: -0.02em; margin: 0; }
+      .lede { font-size: clamp(19px, 2.6vw, 23px); color: var(--dim); margin: 14px 0 0; max-width: 34em; }
+      .go {
+        display: inline-block; margin: 32px 0 0; padding: 15px 32px;
+        background: var(--ink); color: var(--paper); text-decoration: none;
+        font-size: 18px; font-weight: 600; border-radius: 2px;
+      }
+      .go:hover { background: #352e27; }
+      .needs { color: var(--faint); font-size: 15px; margin: 14px 0 0; }
+      figure { margin: 54px 0 0; }
+      figure img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 2px; }
+      figcaption { color: var(--faint); font-size: 14.5px; margin-top: 9px; }
+      h2 { font: 600 24px/1.3 "Iowan Old Style", Georgia, serif; margin: 54px 0 10px; }
+      ul { padding-left: 1.1em; margin: 0; color: var(--dim); }
+      li { margin: 7px 0; }
+      footer { color: var(--faint); font-size: 14.5px; margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); }
+      footer a { color: var(--dim); }
+      @media (prefers-color-scheme: dark) {
+        :root { --ink: #f2ede4; --dim: #c3b8aa; --faint: #8e8276; --line: #f2ede433; --paper: #171411; }
+        .go { background: var(--ink); color: var(--paper); }
+        .go:hover { background: #ded5c8; }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>finaggle</h1>
+      <p class="lede">Pick up a glass, pour it, break it and wind time back — with your hands, through your webcam.</p>
+      <a class="go" href="https://finaggle.finaggle.workers.dev/">Open finaggle &rarr;</a>
+      <p class="needs">Needs a webcam and a laptop or desktop. The camera video never leaves your computer. Contains flashing images.</p>
+
+      <figure>
+        <img src="puddle.jpg" alt="A glass of water standing in a spreading puddle on a wooden table, the light caught on its surface." />
+        <figcaption>Poured out and set back down. The water is simulated, not animated — it finds its own shape, and the glass pushes it out from under its foot.</figcaption>
+      </figure>
+
+      <h2>What it is</h2>
+      <ul>
+        <li>Thirteen gestures read from 21 tracked points per hand: pinch, pour, flick, poke, snap, a doorknob turn of the wrist to rewind.</li>
+        <li>Rigid-body physics and real refraction, in the browser, at sixty frames a second.</li>
+        <li>Every gesture rule is a ratio against the hand's own size, so it works at any distance — and was measured against fifty other people's hands to see where it still gets things wrong.</li>
+        <li>No controller, nothing to install, no account. The webcam picture is read on your own machine and is never sent anywhere.</li>
+      </ul>
+
+      <figure>
+        <img src="panels.jpg" alt="The glass shattered into shards lying in a puddle, with a tutorial card reading Oh no! You shattered the glass and a list of gestures in the corner." />
+        <figcaption>It notices what you did. Shatter the glass and the tutorial changes to tell you how to undo it.</figcaption>
+      </figure>
+
+      <footer>
+        <a href="https://finaggle.finaggle.workers.dev/">finaggle.finaggle.workers.dev</a>
+      </footer>
+    </main>
+  </body>
+</html>
